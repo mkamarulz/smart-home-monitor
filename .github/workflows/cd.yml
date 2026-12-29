@@ -64,9 +64,21 @@ jobs:
           cache-provider: enhanced
           cache-cleanup: on-success
 
-      - name: Restore debug keystore
+      - name: Restore or generate debug keystore
         run: |
-          base64 --decode debug.keystore.base64 > debug.keystore
+          if [ -f debug.keystore.base64 ]; then
+            base64 --decode debug.keystore.base64 > debug.keystore
+          elif [ ! -f debug.keystore ]; then
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
           chmod +x gradlew
 
       - name: Run unit & Robolectric tests via Android CLI
