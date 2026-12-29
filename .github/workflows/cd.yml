@@ -58,8 +58,11 @@ jobs:
           echo "ANDROID_SDK_ROOT=${SDK_PATH}" >> "$GITHUB_ENV"
           android --no-metrics --sdk="${SDK_PATH}" sdk install platform-tools platforms/android-37 build-tools/37.0.0
 
-      - name: Set up Gradle
+      - name: Set up Gradle (gradle-actions-caching)
         uses: gradle/actions/setup-gradle@v6
+        with:
+          cache-provider: enhanced
+          cache-cleanup: on-success
 
       - name: Restore debug keystore
         run: |

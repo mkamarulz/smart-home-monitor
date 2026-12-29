@@ -179,7 +179,7 @@ Both GitHub Actions workflows use the latest **Android CLI** (`android sdk`, `an
 ### Latest GitHub Action Versions Used
 - `actions/checkout@v7`
 - `actions/setup-java@v6` (Temurin JDK 21)
-- `gradle/actions/setup-gradle@v6`
+- `gradle/actions/setup-gradle@v6` (with `cache-provider: enhanced` via `gradle-actions-caching`, read-only on PRs, `cache-cleanup: on-success`)
 - `actions/upload-artifact@v7`
 - `softprops/action-gh-release@v3`
 
