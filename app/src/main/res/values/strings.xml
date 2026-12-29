@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Smart Home Monitor</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_connection_status">Broker connection status indicator</string>
+    <string name="cd_temperature_icon">Temperature sensor icon</string>
+    <string name="cd_humidity_icon">Humidity sensor icon</string>
+    <string name="cd_alert_warning">High temperature alert warning</string>
+    <string name="cd_light_icon">Light switch icon</string>
+    <string name="cd_fan_icon">Fan switch icon</string>
+    <string name="cd_socket_icon">Appliance socket icon</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_reconnect">Reconnect to MQTT broker</string>
+    <string name="cd_demo_badge">Demo mode active</string>
+    <string name="cd_encrypted_badge">Password encrypted with Android Keystore</string>
+    <string name="cd_chart_empty">Waiting for sensor readings chart placeholder</string>
+    <string name="status_waiting">Waiting</string>
+    <string name="status_stale">Stale</string>
+    <string name="status_live">Live</string>
+</resources>

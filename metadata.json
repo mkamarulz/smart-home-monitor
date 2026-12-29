@@ -1,0 +1,6 @@
+{
+  "name": "Smart Home Monitor",
+  "description": "Live MQTT smart home dashboard for temperature, humidity, trend chart, and confirmed appliance controls with encrypted broker settings and demo mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
